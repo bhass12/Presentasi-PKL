@@ -1,0 +1,26 @@
+PENUTUP PKL INDOAPPS: terima kasih, dokumentasi, tanya jawab
+===========================================================
+
+ISI
+  index.html            Halaman contoh: buka dengan klik dua kali.
+  css/penutup.css       CSS penutup dan tiga maskot (wajib).
+  js/penutup.js         JavaScript untuk maskot Oyen, Biru, Kopi (wajib).
+  snippet-penutup.html  Potongan HTML siap tempel ke slide penutupmu.
+
+CARA PAKAI DI PROJEKMU
+  1. Di <head>, tambahkan:
+       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800&display=swap">
+       <link rel="stylesheet" href="css/penutup.css">
+  2. Di akhir <body>, tambahkan:
+       <script src="js/penutup.js" defer></script>
+  3. Salin isi snippet-penutup.html ke slide penutup. Bungkus dengan <div class="el-pn"> kalau slide-mu belum berlatar putih.
+
+MENGUBAH ISI
+  - Foto dokumentasi: ganti tiap <span class="el-pt-f">...</span> dengan
+      <span class="el-pt-f"><img src="fotomu.jpg" alt=""></span>
+    Pakai 6 foto, lalu salin urutan yang sama sekali lagi agar putarannya mulus.
+  - Ucapan bergilir: ubah empat teks <span> di dalam .el-pt-th (tetap 4 buah agar waktunya pas).
+  - Kalimat balon maskot: ubah objek Q di js/penutup.js.
+  - Warna: ubah variabel --el-bl (biru), --el-or (oranye), --el-nv (navy) di bagian atas css/penutup.css.
+  - Semua kelas diawali "el-", jadi tidak bentrok dengan CSS slide-mu.
+  - Animasi otomatis berhenti bagi pengguna yang mengaktifkan "kurangi gerakan".

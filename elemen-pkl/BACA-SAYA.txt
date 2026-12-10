@@ -1,0 +1,59 @@
+ELEMEN ANIMASI PKL INDOAPPS
+===========================
+
+ISI PAKET
+  index.html          Halaman demo: buka dengan klik dua kali untuk melihat semua elemen.
+  css/elemen.css      CSS semua elemen dan maskot (WAJIB disalin ke projekmu).
+  css/halaman.css     CSS khusus halaman demo (TIDAK perlu disalin).
+  js/elemen.js        JavaScript untuk elemen yang butuh (aman dipasang walau elemennya tidak dipakai).
+  snippets/           Potongan HTML siap tempel, satu file per elemen.
+
+CARA PAKAI DI PROJEKMU (3 LANGKAH)
+  1. Di <head> halaman presentasimu, tambahkan:
+       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800&display=swap">
+       <link rel="stylesheet" href="css/elemen.css">
+  2. Di akhir <body>, tambahkan:
+       <script src="js/elemen.js" defer></script>
+  3. Buka file di folder snippets/, salin isinya (tanpa baris komentar di atas kalau mau),
+     lalu tempel di slide yang kamu mau.
+
+  Pastikan folder css/ dan js/ ikut disalin ke projekmu, dan sesuaikan alamat href/src
+  kalau letaknya berbeda.
+
+DAFTAR ELEMEN
+  File snippet               Cocok untuk slide                 Butuh JS
+  01-maskot-menyapa          Cover / pembuka                   Ya
+  02-angka-naik              Gambaran pelaksanaan, kesimpulan  Ya
+  03-alur-pengerjaan         Tentang proyek, alur pengerjaan   Tidak
+  04-perjalanan-data         Hasil frontend dan backend        Tidak
+  05-timeline                Timeline PKL                      Tidak
+  06-orbit-tools             Tools dan teknologi               Tidak
+  07-kode-diketik            Backend                           Ya
+  08-halaman-web             Hasil frontend                    Tidak
+  09-desain-uiux             Desain UI/UX                      Tidak
+  10-terima-kasih            Penutup, tanya jawab              Ya
+  11-maskot-oyen             Bagian teknis                     Ya
+  12-maskot-biru             Pembuka, proyek                   Ya
+  13-maskot-kopi             Soft skill, suka duka, penutup    Ya
+  14-maskot-bertiga          Terima kasih, penutup             Ya
+
+MENGUBAH ISI
+  - Warna: ubah variabel --el-bl (biru), --el-or (oranye), --el-nv (navy) di bagian atas css/elemen.css.
+  - Angka naik: ubah angka di atribut data-el-n pada snippet 02 (dan teks labelnya).
+  - Kode diketik: ganti isi array L di js/elemen.js dengan potongan kode asli proyekmu.
+    Isi bawaan hanya contoh ilustrasi.
+  - Kalimat balon maskot: ubah isi objek Q di js/elemen.js.
+  - Teks timeline, alur, dan tools: ubah langsung teks di snippet HTML-nya.
+  - Ukuran: bungkus elemen dengan <div style="max-width:600px"> atau atur lebar kontainernya.
+
+CATATAN PENTING
+  - Semua nama kelas diawali "el-" dan semua variabel CSS diawali "--el-", jadi tidak akan
+    bentrok dengan CSS slide-mu.
+  - Setiap elemen memakai panel putih (.el-pn). Hapus kelas "el-pn" kalau slide-mu sudah
+    berlatar putih dan kamu tidak ingin panel di dalamnya.
+  - ID yang dipakai: el-code, el-tk, el-th. Jangan pasang elemen yang sama dua kali di satu halaman,
+    kecuali maskot dan angka naik yang aman dipakai berulang.
+  - Kalau slide kamu dimasukkan lewat JavaScript setelah halaman selesai dimuat, elemen yang butuh JS
+    harus ada di halaman sebelum elemen.js berjalan (atau panggil ulang skripnya setelah slide muncul).
+  - Animasi otomatis berhenti bagi pengguna yang mengaktifkan "kurangi gerakan" di perangkatnya.
+  - Font butuh koneksi internet. Untuk offline, unduh font Anton dan Archivo lalu pasang lewat @font-face.
