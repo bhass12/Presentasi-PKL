@@ -7,7 +7,7 @@ Struktur:
   images/      tempat menyimpan foto
 
 Cara membuka: klik kanan index.html di VS Code > Open with Live Server (atau buka langsung di browser).
-Hosting: https://bhass12.github.io/Presentasi-PKL/ (GitHub Pages, deploy otomatis dari branch main).
+Hosting: https://bhass12.github.io/Presentasi-PKL/ (GitHub Pages dari branch main, folder /(root)).
 Navigasi: tombol di layar, tombol panah/Page Up/Page Down, atau geser di HP.
 
 Gambar hanya ditampilkan dari file lokal di folder images/; tidak ada tombol upload di halaman.
