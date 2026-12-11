@@ -1,6 +1,6 @@
 /* Penutup: terima kasih, dokumentasi, tanya jawab. Warna diatur lewat variabel --el-* */
 :root{--el-bl:#4263EB;--el-or:#FF7A3D;--el-nv:#1B2540;--el-soft:#E7ECFA;--el-ln:#D5DCF2;--el-mu:#5B6785}
-.el-pn{background:#fff;color:var(--el-nv);border-radius:22px;padding:26px 18px;overflow:hidden;position:relative;background-image:linear-gradient(var(--el-soft) 1px,transparent 1px),linear-gradient(90deg,var(--el-soft) 1px,transparent 1px);background-size:44px 44px}
+.el-pn{background:transparent;color:var(--el-nv);border-radius:0;padding:0;overflow:hidden;position:relative}
 .el-mk-w{position:relative;width:100%;max-width:210px;margin:0 auto;padding-top:46px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .el-mk-w svg{width:100%;display:block;overflow:visible}
 .el-mk-w::after{content:"";position:absolute;left:18%;right:18%;bottom:-4px;height:12px;border-radius:50%;background:rgba(27,37,64,.14);animation:el-mk-sd 2s ease-in-out infinite}

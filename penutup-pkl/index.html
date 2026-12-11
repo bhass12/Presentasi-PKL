@@ -8,18 +8,19 @@
 <link rel="stylesheet" href="css/penutup.css">
 <style>
 html,body{width:100%;height:100%;overflow:hidden}
-body{box-sizing:border-box;margin:0;padding:0 12px;background:#EEF1F8;font:500 16px/1.5 Archivo,system-ui,sans-serif}
+body{box-sizing:border-box;margin:0;padding:0;background:transparent;font:500 16px/1.5 Archivo,system-ui,sans-serif}
 main{width:100%;height:100%;margin:0 auto;display:grid;align-items:stretch}
-.el-pn{box-sizing:border-box;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vh,36px) clamp(18px,4vw,48px)}
-.el-pt{flex:1;align-content:space-between;grid-template-columns:1.5fr 1fr}
+.el-pn{box-sizing:border-box;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:0}
+.el-pt{flex:1;min-height:0;align-content:space-between;grid-template-columns:1.5fr 1fr;grid-template-rows:minmax(0,1fr) auto auto}
 .el-pt h3{font-size:clamp(59px,calc(8vw + 15px),91px)}
 .el-pt-to{font-size:31px}
 .el-pt-th{height:49px}
 .el-pt-th span{font-size:37px}
 .el-pt-qa{gap:14px;padding:11px 23px 11px 11px;font-size:31px}
 .el-pt-qa i{width:49px;height:49px;font-size:35px}
-.el-pt .el-mk-sc .el-mk-w{max-width:clamp(150px,17vw,220px)}
-.el-pt-f{width:clamp(150px,16vw,190px);height:clamp(110px,13vh,150px)}
+.el-pt .el-mk-sc .el-mk-w{max-width:clamp(95px,15vw,155px)}
+.el-pt-g{margin-top:8px;padding:4px 0}
+.el-pt-f{width:clamp(116px,calc(14vw + 16px),166px);height:clamp(90px,calc(10vh + 16px),111px)}
 @media(max-width:700px){
 .el-pt{grid-template-columns:1fr}
 .el-pt h3{font-size:clamp(54px,calc(8vw + 15px),70px)}
@@ -29,7 +30,7 @@ main{width:100%;height:100%;margin:0 auto;display:grid;align-items:stretch}
 .el-pt-qa{gap:8px;padding:8px 12px 8px 8px;font-size:20px}
 .el-pt-qa i{width:44px;height:44px;font-size:30px}
 .el-pt .el-mk-sc .el-mk-w{max-width:100px}
-.el-pt-f{width:150px;height:110px}
+.el-pt-f{width:126px;height:92px}
 .el-mk-bub{max-width:125px;padding:5px 8px;font-size:11px;text-align:center;white-space:normal}
 }
 </style>
@@ -37,7 +38,18 @@ main{width:100%;height:100%;margin:0 auto;display:grid;align-items:stretch}
 <body>
 <main>
 <div class="el-pn">
-<div class="el-pt"><div><h3>TERIMA <span>KASIH</span></h3><div class="el-pt-to">Terima kasih kepada</div><div class="el-pt-th"><span>PT. IndoApps Solusindo</span><span>Pembina Industri</span><span>Pembina Sekolah</span><span>Bapak dan Ibu Guru</span></div><div class="el-pt-qa"><i>?</i>Sesi Tanya Jawab</div></div><div class="el-mk-sc" data-el-mk-auto><div class="el-mk-w el-mk-oy" data-el-mk="oyen"></div><div class="el-mk-w el-mk-bi" data-el-mk="biru"></div><div class="el-mk-w el-mk-ko" data-el-mk="kopi"></div></div><div class="el-pt-g"><div class="el-pt-t"><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span><span class="el-pt-f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="28" cy="13" r="5" fill="#FF7A3D"/><path d="M3 34 L15 18 L23 28 L28 22 L37 34 Z" fill="#4263EB"/></svg></span></div></div></div>
+<div class="el-pt"><div><h3>TERIMA <span>KASIH</span></h3><div class="el-pt-to">Terima kasih kepada</div><div class="el-pt-th"><span>PT. IndoApps Solusindo</span><span>Pembina Industri</span><span>Pembina Sekolah</span><span>Bapak dan Ibu Guru</span></div><div class="el-pt-qa"><i>?</i>Sesi Tanya Jawab</div></div><div class="el-mk-sc" data-el-mk-auto><div class="el-mk-w el-mk-oy" data-el-mk="oyen"></div><div class="el-mk-w el-mk-bi" data-el-mk="biru"></div><div class="el-mk-w el-mk-ko" data-el-mk="kopi"></div></div><div class="el-pt-g"><div class="el-pt-t">
+      <span class="el-pt-f"><img src="../images/img 7.jpeg" alt="Foto kegiatan PKL 7"></span>
+      <span class="el-pt-f"><img src="../images/img 8.jpeg" alt="Foto kegiatan PKL 8"></span>
+      <span class="el-pt-f"><img src="../images/img 9.jpeg" alt="Foto kegiatan PKL 9"></span>
+      <span class="el-pt-f"><img src="../images/img 10.jpeg" alt="Foto kegiatan PKL 10"></span>
+      <span class="el-pt-f"><img src="../images/img 11.jpeg" alt="Foto kegiatan PKL 11"></span>
+      <span class="el-pt-f"><img src="../images/img 7.jpeg" alt=""></span>
+      <span class="el-pt-f"><img src="../images/img 8.jpeg" alt=""></span>
+      <span class="el-pt-f"><img src="../images/img 9.jpeg" alt=""></span>
+      <span class="el-pt-f"><img src="../images/img 10.jpeg" alt=""></span>
+      <span class="el-pt-f"><img src="../images/img 11.jpeg" alt=""></span>
+    </div></div></div>
 </div>
 </main>
 <script src="js/penutup.js" defer></script>
