@@ -366,7 +366,7 @@ ul.l li:hover:before {
   background-image: url("images/img 1.jpeg");
 }
 .photo-gallery-2 {
-  background-image: url("images/img 2.jpeg");
+  background-image: url("images/img 7.jpeg");
   animation-delay: -1s;
 }
 .photo-gallery-3 {
@@ -374,7 +374,7 @@ ul.l li:hover:before {
   animation-delay: -2s;
 }
 .photo-gallery-4 {
-  background-image: url("images/img 4.jpeg");
+  background-image: url("images/img 11.jpeg");
   animation-delay: -3s;
 }
 .photo-gallery-5 {
@@ -382,7 +382,7 @@ ul.l li:hover:before {
   animation-delay: -4s;
 }
 .photo-gallery-6 {
-  background-image: url("images/img 6.jpeg");
+  background-image: url("images/img 10.jpeg");
   animation-delay: -5s;
 }
 .photo-screen-home {
@@ -2093,6 +2093,7 @@ pre {
   color: var(--mut);
   font-size: clamp(15px,1.45vw,18px);
   line-height: 1.75;
+  margin-top: 30px;
 }
 .slide-impression .gallery-curve {
   position: relative;

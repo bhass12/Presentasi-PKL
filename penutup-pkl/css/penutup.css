@@ -59,10 +59,15 @@
 @keyframes el-pt-pl{to{transform:scale(1.9);opacity:0}}
 .el-pt .el-mk-sc .el-mk-w{max-width:130px}
 .el-pt-g{grid-column:1/-1;overflow:hidden;margin-top:14px;padding:8px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.el-pt-t{display:flex;width:max-content;animation:el-pt-sl 26s linear infinite}
+.el-pt-t{display:flex;width:max-content;animation:el-pt-sl 26s linear infinite;will-change:transform}
 .el-pt-f{flex:none;width:130px;height:96px;margin-right:14px;border-radius:12px;border:4px solid #fff;background:var(--el-soft);box-shadow:0 4px 12px rgba(27,37,64,.18);display:grid;place-items:center;overflow:hidden;transform:rotate(-2.5deg)}
 .el-pt-f:nth-child(even){transform:rotate(2.5deg);background:#FFE9DD}
 .el-pt-f img{width:100%;height:100%;object-fit:cover;display:block}
+.el-pt-f.photo-4 img{object-position:center 32%}
+.el-pt-f.photo-6 img{object-position:center 38%}
+.el-pt-f.photo-2 img{object-position:center 28%}
+.el-pt-f.photo-8 img{object-position:center 35%}
+.el-pt-f.photo-9 img{object-position:center 35%}
 .el-pt-f svg{width:40px;height:40px}
 @keyframes el-pt-sl{to{transform:translateX(-50%)}}
 @media(max-width:700px){.el-pt{grid-template-columns:1fr}}
