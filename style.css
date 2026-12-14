@@ -938,6 +938,7 @@ pre {
   top: 0;
   left: 0;
   height: 5px;
+  display: none;
   background: var(--org);
   width: 0;
   transition: .5s;
