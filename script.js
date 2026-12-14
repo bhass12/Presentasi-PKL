@@ -486,12 +486,26 @@ function speakMascot(wrapper) {
   mascotQuoteIndex[key] = index + 1;
   const bubble = wrapper.querySelector(".el-mk-bub");
   bubble.textContent = quotes[index];
+  bubble.style.removeProperty("transform");
   wrapper.classList.remove("el-mk-hop");
   void wrapper.offsetWidth;
   wrapper.classList.add("el-mk-hop", "el-mk-on");
+  if (wrapper.closest(".slide-closing")) {
+    window.requestAnimationFrame(() => {
+      if (!wrapper.classList.contains("el-mk-on")) return;
+      const bounds = bubble.getBoundingClientRect();
+      const shift = bounds.left < 8
+        ? 8 - bounds.left
+        : bounds.right > window.innerWidth - 8
+          ? window.innerWidth - 8 - bounds.right
+          : 0;
+      if (shift) bubble.style.transform = `translateX(${shift}px) scale(1)`;
+    });
+  }
   window.clearTimeout(wrapper._bubbleTimer);
   wrapper._bubbleTimer = window.setTimeout(() => {
     wrapper.classList.remove("el-mk-on", "el-mk-hop");
+    bubble.style.removeProperty("transform");
   }, 2300);
 }
 
@@ -502,17 +516,18 @@ document.querySelectorAll("[data-el-mk]").forEach((wrapper) => {
   wrapper.addEventListener("click", () => speakMascot(wrapper));
 });
 
-const autoMascotGroup = document.querySelector("[data-el-mk-auto]");
-if (autoMascotGroup && !reducedMotion.matches) {
-  const mascots = Array.from(autoMascotGroup.querySelectorAll("[data-el-mk]"));
-  let mascotTurn = 0;
-  window.setInterval(() => {
-    const ownerSlide = autoMascotGroup.closest(".s");
-    if (ownerSlide && !ownerSlide.classList.contains("on")) return;
-    if (mascots.length === 0) return;
-    speakMascot(mascots[mascotTurn % mascots.length]);
-    mascotTurn += 1;
-  }, 2600);
+if (!reducedMotion.matches) {
+  document.querySelectorAll("[data-el-mk-auto]").forEach((autoMascotGroup) => {
+    const mascots = Array.from(autoMascotGroup.querySelectorAll("[data-el-mk]"));
+    let mascotTurn = 0;
+    window.setInterval(() => {
+      const ownerSlide = autoMascotGroup.closest(".s");
+      if (ownerSlide && !ownerSlide.classList.contains("on")) return;
+      if (mascots.length === 0) return;
+      speakMascot(mascots[mascotTurn % mascots.length]);
+      mascotTurn += 1;
+    }, 2600);
+  });
 }
 
 const thanksMaskotSvg = "<svg viewBox=\"0 0 130 140\" role=\"img\" aria-label=\"Maskot menyapa\"><polygon points=\"20,20 50,40 24,54\" fill=\"#E8590C\"/><polygon points=\"110,20 80,40 106,54\" fill=\"#E8590C\"/><circle cx=\"65\" cy=\"82\" r=\"44\" fill=\"#FF7A3D\"/><circle cx=\"17\" cy=\"88\" r=\"10\" fill=\"#FF7A3D\"/><circle class=\"el-arm\" cx=\"113\" cy=\"88\" r=\"10\" fill=\"#FF7A3D\"/><g class=\"el-eyes\"><circle cx=\"49\" cy=\"74\" r=\"12\" fill=\"#fff\"/><circle cx=\"81\" cy=\"74\" r=\"12\" fill=\"#fff\"/><circle cx=\"50\" cy=\"75\" r=\"5.5\" fill=\"#1B2540\"/><circle cx=\"82\" cy=\"75\" r=\"5.5\" fill=\"#1B2540\"/></g><path d=\"M53 98 Q65 107 77 98\" stroke=\"#1B2540\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"46\" y=\"122\" width=\"15\" height=\"10\" rx=\"5\" fill=\"#E8590C\"/><rect x=\"69\" y=\"122\" width=\"15\" height=\"10\" rx=\"5\" fill=\"#E8590C\"/></svg>";
